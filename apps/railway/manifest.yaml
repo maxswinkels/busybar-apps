@@ -1,0 +1,10 @@
+name: Railway
+author: echohack
+description: A slate bullet train crosses a quiet valley at night. A 30 second loop the bar plays on its own, made for the idle screen.
+tags:
+  - ambient
+  - animation
+  - pixel-art
+  - train
+preview: ./preview.gif
+repo: https://github.com/echohack/busybar-railway
