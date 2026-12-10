@@ -34,9 +34,9 @@ from pathlib import Path
 APP = "railway"
 PRIORITY = 20
 ANIM = "railway.anim"
-ANIM_COMMIT = "df046fa097b0d331ffcae19207667f7e4887b46c"
+ANIM_COMMIT = "c0f43e5696790c54e74f0e169002b635adc169f3"
 ANIM_URL = f"https://raw.githubusercontent.com/echohack/busybar-railway/{ANIM_COMMIT}/{ANIM}"
-ANIM_SHA256 = "ef5f5b0aa502ef3720dd0a71a138262a44660a89ebc8309f91f1a7a01b62599e"
+ANIM_SHA256 = "9c414463e816350a5c3c0e7bf05d1d6592b3733f5df4119f10acffe10a4ada55"
 CACHE = Path(__file__).resolve().parent / ANIM
 SIDECAR = "railway.sha"
 UPLOAD_TIMEOUT = 180
