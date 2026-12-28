@@ -46,6 +46,7 @@ COINS = [
     ("bitcoin", "BTC"),
     ("ethereum", "ETH"),
     ("chainlink", "LINK"),
+    ("nano", "XNO"),
     ("milady-cult-coin", "CULT"),
 ]
 
